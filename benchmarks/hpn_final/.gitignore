@@ -1,0 +1,4 @@
+runs/
+experiments.log
+figures/*.png
+__pycache__/
